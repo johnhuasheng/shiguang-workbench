@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-electron/
+release/
+测试资料/
+tests/output/
+backups/
+*.log

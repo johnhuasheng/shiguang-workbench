@@ -1,0 +1,63 @@
+{
+  "Version": "1.6.0",
+  "CheckedAt": "2026-10-27T01:30:11.5812956+08:00",
+  "Archive": "拾光工作台-v1.6.0-Windows-x64.zip",
+  "ArchiveBytes": 142478965,
+  "ArchiveSHA256": "FAEF5D3D219EE13B040AF97274FAAE63CB88C30487A48945F1F15CF9A72CC666",
+  "ZipEntryCount": 94,
+  "ContentChecks": [
+    {
+      "File": "拾光工作台.exe",
+      "SHA256": "5C4718CD0863732B5C16D6B4001CEDA79F6DA2F2C068E135326D115712D459B4",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/dist-electron/main.cjs",
+      "SHA256": "D67CE97D90F9F1670ABBA9AE4587E357818FBB9C5C27838EB7F1A36588B2DE02",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/dist-electron/indexer.cjs",
+      "SHA256": "61FD479A53E3B912FE75878FF61B587941D50716119EA316EC46ACB05D74DCF0",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/dist-electron/preload.cjs",
+      "SHA256": "5536314A2BFE75FAF45A0CD8AC3D13566A426B5AD69D99DCAA6B03397C3A3E28",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/package.json",
+      "SHA256": "B5AE78807AF00BB5D5183A8DF11F36ACAE683690EAAA857D40640C6926D07155",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/dist/assets/index-CvuHIfju.js",
+      "SHA256": "10C56BC7E0EB5E34320C76CEC6583EAECDAA85DC7B3FC6E1B4D5AA2F3DE6EA83",
+      "Matches": true
+    },
+    {
+      "File": "使用说明.md",
+      "SHA256": "E0C6A61DF75CE5B25CE6B739BE5C9A37EC887C370BC29B0611C16A9723A96C47",
+      "Matches": true
+    },
+    {
+      "File": "导航验证说明.md",
+      "SHA256": "6258692FE3DCFF76CBDEA2D1BBFBFAD93712E611C2C6BE31F56819B35818D777",
+      "Matches": true
+    }
+  ],
+  "NewNavigationUnitPassed": 2,
+  "BackendUnitBaseline": "1.5.0:18 passed; unchanged backend not rerun",
+  "SourceNavigationPassed": 8,
+  "SourcePracticalPassed": 11,
+  "SourceQuickAddPassed": 9,
+  "PortableNavigationPassed": 8,
+  "PortableAutoIndexPassed": 5,
+  "PortableFilterBatchPassed": 9,
+  "PageErrors": 0,
+  "FormalConfigSHA256": "F80FB2C9296E048017B325C53A3869F686212FE4583B942799A8269F2A0D2FDE",
+  "FormalConfigMatchesBackup": true,
+  "SourceMainMatchesPackage": true,
+  "SourceFrontendMatchesPackage": true
+}

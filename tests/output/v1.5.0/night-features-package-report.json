@@ -1,0 +1,46 @@
+{
+  "startedAt": "2026-10-26T17:08:42.500Z",
+  "runRoot": "C:\\Users\\HJK\\Desktop\\vibe coding作品\\拾光工作台\\测试资料\\夜间首轮验证-1793034522306",
+  "bundle": "C:\\Users\\HJK\\Desktop\\vibe coding作品\\拾光工作台\\release\\拾光工作台-v1.5.0-Windows-x64",
+  "checks": [
+    {
+      "name": "当前文件夹筛选只查当前层，Ctrl+F聚焦正确",
+      "passed": true
+    },
+    {
+      "name": "当前层可按文件类型、标签和备注组合筛选",
+      "passed": true
+    },
+    {
+      "name": "当前文件夹筛选先匹配再分页，160项的第二页为10项",
+      "passed": true
+    },
+    {
+      "name": "进入子文件夹自动清空当前层筛选，仍能递归搜索整个项目",
+      "passed": true
+    },
+    {
+      "name": "目录批量添加多个标签自动去重，保留已有标签和文件备注收藏",
+      "passed": true
+    },
+    {
+      "name": "批量移除当前筛选标签后自动恢复列表，不误显示资料消失",
+      "passed": true
+    },
+    {
+      "name": "标签超限时批量事务整体不生效，非法参数被拒绝",
+      "passed": true
+    },
+    {
+      "name": "批量标签重启后恢复，原始资料字节不改变，小窗口无横向溢出",
+      "passed": true
+    },
+    {
+      "name": "编辑弹窗打开时Ctrl+K不会把焦点带到背景搜索框",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "completedAt": "2026-10-26T17:08:49.849Z"
+}

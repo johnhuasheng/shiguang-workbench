@@ -1,0 +1,43 @@
+{
+  "name": "shiguang-workbench",
+  "version": "1.9.0",
+  "private": true,
+  "type": "module",
+  "description": "拾光工作台 · Windows 本地个人文件工作台",
+  "main": "dist-electron/main.cjs",
+  "scripts": {
+    "build": "tsc --noEmit && vite build && node scripts/build-electron.mjs",
+    "start": "electron .",
+    "dev": "npm run build && electron .",
+    "test": "node --import tsx --test tests/core.test.ts tests/drafts.test.ts tests/changes.test.ts tests/navigation.test.ts tests/batch-undo.test.ts",
+    "test:batch-undo": "node scripts/batch-undo-test.mjs",
+    "test:help": "node scripts/help-test.mjs",
+    "test:navigation": "node scripts/navigation-test.mjs",
+    "test:indexer-recovery": "node scripts/indexer-recovery-test.mjs",
+    "test:auto-index": "node scripts/auto-index-test.mjs",
+    "test:drafts": "node scripts/draft-test.mjs",
+    "test:desktop": "node scripts/desktop-test.mjs",
+    "test:quick-add": "node scripts/quick-add-test.mjs",
+    "test:practical": "node scripts/practical-test.mjs",
+    "test:night": "node scripts/night-features-test.mjs",
+    "package": "npm run build && node scripts/package.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "electron": "40.10.2",
+    "esbuild": "^0.25.0",
+    "playwright": "^1.56.0",
+    "prettier": "^3.9.10",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0"
+  }
+}

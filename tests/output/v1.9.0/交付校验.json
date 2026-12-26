@@ -1,0 +1,585 @@
+{
+  "Version": "1.9.0",
+  "CheckedAt": "2026-10-27T06:34:57.6253058+08:00",
+  "Archive": "拾光工作台-v1.9.0-Windows-x64.zip",
+  "ArchiveBytes": 142500928,
+  "ArchiveSHA256": "95ED0D305FEA2D725E34E66382F51B31C275648D46D986BCBEB2B33C3941CC7D",
+  "ZipFilesAllMatch": true,
+  "ReleaseFiles": 100,
+  "ContentChecks": [
+    {
+      "File": "草稿保护验证说明.md",
+      "SHA256": "6435792E92CFE22E152238C5338AB7817594A88412A3E8A55E80776B1B7B82DC",
+      "Matches": true
+    },
+    {
+      "File": "导航验证说明.md",
+      "SHA256": "6258692FE3DCFF76CBDEA2D1BBFBFAD93712E611C2C6BE31F56819B35818D777",
+      "Matches": true
+    },
+    {
+      "File": "恢复与回退.md",
+      "SHA256": "6B6B2DF3ECC6CAF26102CF086D376A42F92D3EE291C5FC9051E48455B06F4A28",
+      "Matches": true
+    },
+    {
+      "File": "批量撤销验证说明.md",
+      "SHA256": "C76AF1ED92D37EC081DEDA6F34996A9CCC409EA4E550CD4BBFD28B85BCD0F6E7",
+      "Matches": true
+    },
+    {
+      "File": "启动拾光工作台.cmd",
+      "SHA256": "5D9B6C746075F52178E361AA928B02EE9F106E54E507761DF06D218DA7409D28",
+      "Matches": true
+    },
+    {
+      "File": "实际验证报告.md",
+      "SHA256": "EB91FC8141466EC438CA821474AFEEADFC4A6569038C52E441D6D3FFF7A0BC32",
+      "Matches": true
+    },
+    {
+      "File": "实用优化验证说明.md",
+      "SHA256": "1DC92045E2F9AC0A182D69BCDBDBE4F581D042F6304F64C63092A2D39929C0DB",
+      "Matches": true
+    },
+    {
+      "File": "拾光工作台.exe",
+      "SHA256": "5C4718CD0863732B5C16D6B4001CEDA79F6DA2F2C068E135326D115712D459B4",
+      "Matches": true
+    },
+    {
+      "File": "使用说明.md",
+      "SHA256": "B50B069E5B876A427D8E6E70731BA4FE0B72FB0866FC31A5F18D8F4167E46FF7",
+      "Matches": true
+    },
+    {
+      "File": "使用指引验证说明.md",
+      "SHA256": "15A4351F97C2D0A2113BF7923EF2BAD9CE74E2A79E169207EE429057D55B60E0",
+      "Matches": true
+    },
+    {
+      "File": "索引恢复验证说明.md",
+      "SHA256": "9EF875EB776815B9EE0F2140D6E79A908C1D83B3A20D6BED98F50B1819A3B553",
+      "Matches": true
+    },
+    {
+      "File": "先读这里.md",
+      "SHA256": "2DAD0F89842E2203A40D3E0A25F8453DB55CBC9DCFEAD8773243ABC68810B7CD",
+      "Matches": true
+    },
+    {
+      "File": "验收清单.md",
+      "SHA256": "BE505E0618575DE374A59F40B8CD9BBC8F430A383B525847AB0B2BBC1C50B0D4",
+      "Matches": true
+    },
+    {
+      "File": "验证说明.md",
+      "SHA256": "2FCD80FDCFBCD4882E4CBA3EAD5BA831A2D259CDC96205F972A9C136F76E2930",
+      "Matches": true
+    },
+    {
+      "File": "夜间优化记录.md",
+      "SHA256": "4A3D00606A78080080685BD4061725B8DC343DEDB6035B48C32480B1629A0103",
+      "Matches": true
+    },
+    {
+      "File": "自动索引验证说明.md",
+      "SHA256": "01280BB0951C84AE0CC9E56798584A7C5584F8A5E57409DA19F0FC97D35D230C",
+      "Matches": true
+    },
+    {
+      "File": "自动添加验证说明.md",
+      "SHA256": "795ABE2C84C3B485BE9D355DE60891870AE46FC3E6A756CEED4369A459B3069F",
+      "Matches": true
+    },
+    {
+      "File": "chrome_100_percent.pak",
+      "SHA256": "CBE052E9BD36032CDE9D0AD7496D611C6A3C98A130B960E1298D490254BE1159",
+      "Matches": true
+    },
+    {
+      "File": "chrome_200_percent.pak",
+      "SHA256": "6593BA8ECE63001A3FB77BD1D872566EDEB26213A1BE8E852DD956F6D0E2C93E",
+      "Matches": true
+    },
+    {
+      "File": "d3dcompiler_47.dll",
+      "SHA256": "C8E25ABD3D45DFB55966A74613258C39B4A83EA2AC77F2F80903499F4D5C03F0",
+      "Matches": true
+    },
+    {
+      "File": "dxcompiler.dll",
+      "SHA256": "ECE5D4A3AA8BE7DDCBE81117282E8EA46E5A47D4504A0922084F242EB25F9D45",
+      "Matches": true
+    },
+    {
+      "File": "dxil.dll",
+      "SHA256": "436F128F22050AE27323DA61321A469DE0678DEF7A4E6D86F9CCAD4858724F0A",
+      "Matches": true
+    },
+    {
+      "File": "ffmpeg.dll",
+      "SHA256": "3D57A182416EE27825B363B6B5C55224A2A915FA65DABDCFC7C7993843DA8E6C",
+      "Matches": true
+    },
+    {
+      "File": "icudtl.dat",
+      "SHA256": "1CF67874B5A87A8363A86FB3F81E3CBBED54D389062DAB8FB52308D5CF8C8612",
+      "Matches": true
+    },
+    {
+      "File": "libEGL.dll",
+      "SHA256": "9B336BB76628EAB6952DAD742E8EDB6BB2D9BB3475048D797D2D21731B50AD7B",
+      "Matches": true
+    },
+    {
+      "File": "libGLESv2.dll",
+      "SHA256": "2247F485671A6CA032BF757E645902A549829F5174A20E912D1571B1EDC1C100",
+      "Matches": true
+    },
+    {
+      "File": "LICENSE",
+      "SHA256": "5154E165BD6C2CC0CFBCD8916498C7ABAB0497923BAFCD5CB07673FE8480087D",
+      "Matches": true
+    },
+    {
+      "File": "LICENSES.chromium.html",
+      "SHA256": "1145A9FAAADF10F97AB6A1D0C5B7F74C6A2EAE46B532F168A233B9A5CD7D52CF",
+      "Matches": true
+    },
+    {
+      "File": "resources.pak",
+      "SHA256": "5E2FD4D456E6A5B999C3C0A099340035B0FCBBE40A8F072D0464A400BD04800B",
+      "Matches": true
+    },
+    {
+      "File": "snapshot_blob.bin",
+      "SHA256": "7465AFD52C876D08D4F0B645CD4C49CD9122B59B122220706DC21949A01F00F0",
+      "Matches": true
+    },
+    {
+      "File": "v8_context_snapshot.bin",
+      "SHA256": "8B47181DB61D20574CF3407FFBFEA0F4584D4D74B5E5BCD873DBAD5B19D4D0ED",
+      "Matches": true
+    },
+    {
+      "File": "version",
+      "SHA256": "6893DD219AAF387F9709203C44EDB435C617E19D2E8257A80D25F4DB695E53FB",
+      "Matches": true
+    },
+    {
+      "File": "vk_swiftshader_icd.json",
+      "SHA256": "32D83FF113FEF532A9F97E0D2831F8656628AB1C99E9060F0332B1532839AFD9",
+      "Matches": true
+    },
+    {
+      "File": "vk_swiftshader.dll",
+      "SHA256": "775DFE872A730E9597AACAFA1CB15D587390E66EA79C5D4AFA686588ADD6A03E",
+      "Matches": true
+    },
+    {
+      "File": "vulkan-1.dll",
+      "SHA256": "5A75141621AD5FA7E14264C0709322A0F0E1B946294D56319E7AD06F6270B236",
+      "Matches": true
+    },
+    {
+      "File": "locales/af.pak",
+      "SHA256": "F500BA115F773738D84FEB12A909F8E9509F94B1D45BC86FF6EEFDCA6C7F1FA7",
+      "Matches": true
+    },
+    {
+      "File": "locales/am.pak",
+      "SHA256": "4B2DCC369FB50860CC87929488AA9B6E35D973A5234B77EC907E2FE2A8790931",
+      "Matches": true
+    },
+    {
+      "File": "locales/ar.pak",
+      "SHA256": "71D8F4F3A910647572CCFAA9B75D1CC158073C7AAC9FA4372578160380F71475",
+      "Matches": true
+    },
+    {
+      "File": "locales/bg.pak",
+      "SHA256": "7AB64589CB8B221DDCCD0BBA60CD27B57445DCFA1D1BF282A908AFCBE24F8205",
+      "Matches": true
+    },
+    {
+      "File": "locales/bn.pak",
+      "SHA256": "FCA72236CEF1F37E81A0002B18473237E1FD9C170BD809F2D82DEE5617ABF082",
+      "Matches": true
+    },
+    {
+      "File": "locales/ca.pak",
+      "SHA256": "8076FE9DE4102465252EC963DBD26149918BCD4C8C71BC16DDB5B691F78DA14B",
+      "Matches": true
+    },
+    {
+      "File": "locales/cs.pak",
+      "SHA256": "D3043F0EA0A91D7089B9BD46EBD2192CFA77A1AD9D07D6DD0E72DB2F03307DB4",
+      "Matches": true
+    },
+    {
+      "File": "locales/da.pak",
+      "SHA256": "4A80237C4E8761925583A5F404F1EB9FC4B0591724CBEF057B50C935E67F9893",
+      "Matches": true
+    },
+    {
+      "File": "locales/de.pak",
+      "SHA256": "B0FCC971930FEEBD20752910406A251AB515DD8377C926EFBF0730ECDADAC00F",
+      "Matches": true
+    },
+    {
+      "File": "locales/el.pak",
+      "SHA256": "1079CD78B3CBAA80BC5A1068DDE1201EAE8211F935A4FAA8FD1B2E881DDCFDE1",
+      "Matches": true
+    },
+    {
+      "File": "locales/en-GB.pak",
+      "SHA256": "D7FF81E2CB2956BC159B6FF806D39177B1F886F6C0DE88E5E3A42655B3B0B2C3",
+      "Matches": true
+    },
+    {
+      "File": "locales/en-US.pak",
+      "SHA256": "EF30389492CC2D31BC5C162056FE68C27A5D57B0A69F5F878562325F795C5185",
+      "Matches": true
+    },
+    {
+      "File": "locales/es-419.pak",
+      "SHA256": "0F5AF329AAE315473EF60E4E9E4CF2168AF9A5A53C24C5D6367DD87B7E3F146A",
+      "Matches": true
+    },
+    {
+      "File": "locales/es.pak",
+      "SHA256": "CC3D7C3F694333F8B83127131B665130705598AB1AD7E1E16A0359AD52A73AA6",
+      "Matches": true
+    },
+    {
+      "File": "locales/et.pak",
+      "SHA256": "2D9EDAEBD948A518CA0074EE9B3E0840BDFAFE4391EC8435A1F0F7072D88AC7D",
+      "Matches": true
+    },
+    {
+      "File": "locales/fa.pak",
+      "SHA256": "D26E6E0CF1786B01E3F7257469FE048871218113DB5C51B9F72A5FA0D242E8CF",
+      "Matches": true
+    },
+    {
+      "File": "locales/fi.pak",
+      "SHA256": "B87CBC298D42619699A207CEC6BBC34567528CC0B37EA2059F48CD2C63B857A0",
+      "Matches": true
+    },
+    {
+      "File": "locales/fil.pak",
+      "SHA256": "BE9A51A3E3BBB334EF1DCEC3F85F5D884E04D5580B4E7A24E9D5BBF84FA56E1F",
+      "Matches": true
+    },
+    {
+      "File": "locales/fr.pak",
+      "SHA256": "2A7E6756253D85EDB24A27E4E3F8E43BA1B124160CC1ADAE9792195ABBBF7A5F",
+      "Matches": true
+    },
+    {
+      "File": "locales/gu.pak",
+      "SHA256": "2623480AB810561CA86EACAA6B09EC67D4716E74484917A9931CAAFE57F183D7",
+      "Matches": true
+    },
+    {
+      "File": "locales/he.pak",
+      "SHA256": "C6712BE63D5D0337C345CF03AF8A492200E1CDBFA124801620B58F7212C20C90",
+      "Matches": true
+    },
+    {
+      "File": "locales/hi.pak",
+      "SHA256": "04007246AA9ACDE32D4AB3E0EDB6C898E995D6B716579911D76A8E169538074A",
+      "Matches": true
+    },
+    {
+      "File": "locales/hr.pak",
+      "SHA256": "A6C1D62D5EBF72ABA06B83DA68C2A7E4ED77817CFA6E5F6F531DF9DDD2D67F12",
+      "Matches": true
+    },
+    {
+      "File": "locales/hu.pak",
+      "SHA256": "BD054C1C8C9F4A53106ACCC3C61310322A160D9C66C6317A63C91D17EACEE23A",
+      "Matches": true
+    },
+    {
+      "File": "locales/id.pak",
+      "SHA256": "81574AA518C3CF7DAB5E08510DB9180A7A4D1E115A97FEE8AE471B423301E793",
+      "Matches": true
+    },
+    {
+      "File": "locales/it.pak",
+      "SHA256": "516392EE5C30CCE472C5E2F6EA72C9607FDE7D543791840B2147BA126277FAE8",
+      "Matches": true
+    },
+    {
+      "File": "locales/ja.pak",
+      "SHA256": "F83467016FE545C2D7FFB29818B63141936DDBEB347EECB94DBCC4DD7AEBC160",
+      "Matches": true
+    },
+    {
+      "File": "locales/kn.pak",
+      "SHA256": "6E4307CB71B0086F9173FE76675F12D017F2318F31930C9B7551552D10608876",
+      "Matches": true
+    },
+    {
+      "File": "locales/ko.pak",
+      "SHA256": "DDEE44A6CB30A5F19FB7E2F475EF38CA866CCD9454807F04B028F211D6E0638D",
+      "Matches": true
+    },
+    {
+      "File": "locales/lt.pak",
+      "SHA256": "38A85C44924159A7096AC757E11A6E3EC94058E40D661B45E796C29B1FFC2FE6",
+      "Matches": true
+    },
+    {
+      "File": "locales/lv.pak",
+      "SHA256": "B1789EFBE97746E1CEB8ECA5FEC1BACF84E2F157CB24BA10487141F80A8D0FE6",
+      "Matches": true
+    },
+    {
+      "File": "locales/ml.pak",
+      "SHA256": "35E3ECBC30A2BA8EEEAFA884B63B502876086E4F58694AFACE215280620B6FF4",
+      "Matches": true
+    },
+    {
+      "File": "locales/mr.pak",
+      "SHA256": "20121228E7790B61C69D3E8A825098002BAE61884B2C6CD84189C31415A594F6",
+      "Matches": true
+    },
+    {
+      "File": "locales/ms.pak",
+      "SHA256": "3D504AD265B71B6DE6E1D65A5A92C0A5F3D9AC188CB073D6391A0884217D6580",
+      "Matches": true
+    },
+    {
+      "File": "locales/nb.pak",
+      "SHA256": "BF454559AF0C66C2BEB108B45664BBCE95C8FC6CA6E9E176D77161C2AC3C2C09",
+      "Matches": true
+    },
+    {
+      "File": "locales/nl.pak",
+      "SHA256": "6562756131AC1966805981BDDD08C4330AB4CBCFED836482203BD6A819E6D99D",
+      "Matches": true
+    },
+    {
+      "File": "locales/pl.pak",
+      "SHA256": "A7266A664CFB74895E2B9099F67F179043DF848E8BDF97264756E8383367C66F",
+      "Matches": true
+    },
+    {
+      "File": "locales/pt-BR.pak",
+      "SHA256": "1AB6DEE0FB09DFE1C53CF196EFE404041835602BCE797877F7FA89B2011BECF6",
+      "Matches": true
+    },
+    {
+      "File": "locales/pt-PT.pak",
+      "SHA256": "1001AF3F01E2E52B535B8C9F9E37F356998B597FFE6BFA90D23A2500D0EFC3A4",
+      "Matches": true
+    },
+    {
+      "File": "locales/ro.pak",
+      "SHA256": "2FECA2991C73A665D1503B9C1320B518658EA940A62F35B75F7780D4EF0B054A",
+      "Matches": true
+    },
+    {
+      "File": "locales/ru.pak",
+      "SHA256": "8487E04FAB7B7350E17F3441455C4995D12AC870FF8F2B97DD44AEED1A3F0169",
+      "Matches": true
+    },
+    {
+      "File": "locales/sk.pak",
+      "SHA256": "ABE4F0F69555A929F3F9E992208CF178B86C300803FB1E01C7C78E5FA96CE1A2",
+      "Matches": true
+    },
+    {
+      "File": "locales/sl.pak",
+      "SHA256": "105F19BD95178AFDD37507B09187B7E57F660FC8CBAF61840E770A0DBD624989",
+      "Matches": true
+    },
+    {
+      "File": "locales/sr.pak",
+      "SHA256": "C85A6A25A18CBF773861255BDF09DBBBF6E7DA0B56196D02ED9ED48B7C1BFA7E",
+      "Matches": true
+    },
+    {
+      "File": "locales/sv.pak",
+      "SHA256": "50EE47F0ECAB084A1E47FD1055F14204A904E02E76CC11F056880027BB30F0B4",
+      "Matches": true
+    },
+    {
+      "File": "locales/sw.pak",
+      "SHA256": "039C517EF328C62D1FED7E8B6D229F6D30F09DF5AABD79503D6798E37ED89315",
+      "Matches": true
+    },
+    {
+      "File": "locales/ta.pak",
+      "SHA256": "B629034F195F1B354F959186F9C9DE6A8E5FCB8ED98F2B120CBE574681A96F6D",
+      "Matches": true
+    },
+    {
+      "File": "locales/te.pak",
+      "SHA256": "B226521143030F9C0253E26E45603DB8817A106253F085E731DED1269BE74127",
+      "Matches": true
+    },
+    {
+      "File": "locales/th.pak",
+      "SHA256": "ADEC2C1293D2BFC4C4E49D78B4D1A27F1D68B79398935AA45219736AB90903E7",
+      "Matches": true
+    },
+    {
+      "File": "locales/tr.pak",
+      "SHA256": "B38C37FBC4DE0D502FA8FDB0E628D40E84DD4C3AE9A5D3191405635F8C815343",
+      "Matches": true
+    },
+    {
+      "File": "locales/uk.pak",
+      "SHA256": "3D19684EE617AA6465E25DB6927E257F290DED63EAD9402C440A34D5983B7585",
+      "Matches": true
+    },
+    {
+      "File": "locales/ur.pak",
+      "SHA256": "4047D247F7827A03A5C64F252A9E5A5AC9FABC75BDD03B87A3D248EEFCA03648",
+      "Matches": true
+    },
+    {
+      "File": "locales/vi.pak",
+      "SHA256": "263DBE4EA8B3AB7F189B91D6707FDFBA604D02894BC50483A8B562334D303A4C",
+      "Matches": true
+    },
+    {
+      "File": "locales/zh-CN.pak",
+      "SHA256": "CBA14B4E279269DAF8E7E7925039DF8EB37A9B7459A27A41E57C933FCCB745FC",
+      "Matches": true
+    },
+    {
+      "File": "locales/zh-TW.pak",
+      "SHA256": "C425D71D1D06BA214857EFDA2A33B098D8D8469705840E13AA6E663963871DB3",
+      "Matches": true
+    },
+    {
+      "File": "resources/default_app.asar",
+      "SHA256": "BA7945028C515F55715AEFC66F84EE41FDBC56A60A795287BEA4066ABE643ACF",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/package.json",
+      "SHA256": "0DF4021A6BBBC8BB034B39BF9E788992237DECD1672D7FCF65A5AF84F0C4FE31",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/assets/icon.ico",
+      "SHA256": "D5E62969824D536FC6C330A29517B43281383360D634E9BCB5D5293085852E89",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/assets/icon.png",
+      "SHA256": "706E6C66E72D7B2C7A3DB112D4DA053E35835C55E9D9F677E6DCFF9DD6470415",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/dist/index.html",
+      "SHA256": "4752F01B9021E05A5F4E1A931193D649A8533606576D85AE89C0B1E7AD248FC9",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/dist/assets/index-B0L3y7nV.js",
+      "SHA256": "6897FDFB986CF32F18F9F47D58F0163FAB34B8BD4E93DFBA7B48D81B0EDBBFF6",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/dist/assets/index-Cvq_p9DO.css",
+      "SHA256": "7F6EB10091D3872CEBB67AC0CE1DD2C120CA9CCAB8799778E7A5FC697F4EC250",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/dist-electron/indexer.cjs",
+      "SHA256": "61FD479A53E3B912FE75878FF61B587941D50716119EA316EC46ACB05D74DCF0",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/dist-electron/main.cjs",
+      "SHA256": "C60D8D174CA94E5636DAE44FA58F8603462992B7D3F62652CAE79453DD482160",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/dist-electron/preload.cjs",
+      "SHA256": "CCEB4AC8FD98C9622D7932FBF71128C8199355A8E2D429EC668A86F4EA9CA7FE",
+      "Matches": true
+    }
+  ],
+  "SourceBuildChecks": [
+    {
+      "File": "assets/icon.ico",
+      "SHA256": "D5E62969824D536FC6C330A29517B43281383360D634E9BCB5D5293085852E89",
+      "Matches": true
+    },
+    {
+      "File": "assets/icon.png",
+      "SHA256": "706E6C66E72D7B2C7A3DB112D4DA053E35835C55E9D9F677E6DCFF9DD6470415",
+      "Matches": true
+    },
+    {
+      "File": "dist/index.html",
+      "SHA256": "4752F01B9021E05A5F4E1A931193D649A8533606576D85AE89C0B1E7AD248FC9",
+      "Matches": true
+    },
+    {
+      "File": "dist/assets/index-B0L3y7nV.js",
+      "SHA256": "6897FDFB986CF32F18F9F47D58F0163FAB34B8BD4E93DFBA7B48D81B0EDBBFF6",
+      "Matches": true
+    },
+    {
+      "File": "dist/assets/index-Cvq_p9DO.css",
+      "SHA256": "7F6EB10091D3872CEBB67AC0CE1DD2C120CA9CCAB8799778E7A5FC697F4EC250",
+      "Matches": true
+    },
+    {
+      "File": "dist-electron/indexer.cjs",
+      "SHA256": "61FD479A53E3B912FE75878FF61B587941D50716119EA316EC46ACB05D74DCF0",
+      "Matches": true
+    },
+    {
+      "File": "dist-electron/main.cjs",
+      "SHA256": "C60D8D174CA94E5636DAE44FA58F8603462992B7D3F62652CAE79453DD482160",
+      "Matches": true
+    },
+    {
+      "File": "dist-electron/preload.cjs",
+      "SHA256": "CCEB4AC8FD98C9622D7932FBF71128C8199355A8E2D429EC668A86F4EA9CA7FE",
+      "Matches": true
+    }
+  ],
+  "CurrentPackageReports": [
+    {
+      "File": "desktop-package-report.json",
+      "Checks": 18,
+      "PageErrors": 0,
+      "Passed": true
+    },
+    {
+      "File": "help-package-report.json",
+      "Checks": 7,
+      "PageErrors": 0,
+      "Passed": true
+    },
+    {
+      "File": "indexer-recovery-package-report.json",
+      "Checks": 7,
+      "PageErrors": 0,
+      "Passed": true
+    },
+    {
+      "File": "navigation-package-report.json",
+      "Checks": 8,
+      "PageErrors": 0,
+      "Passed": true
+    },
+    {
+      "File": "quick-add-package-report.json",
+      "Checks": 9,
+      "PageErrors": 0,
+      "Passed": true
+    }
+  ]
+}

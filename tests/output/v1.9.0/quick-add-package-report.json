@@ -1,0 +1,46 @@
+{
+  "startedAt": "2026-10-26T18:39:36.433Z",
+  "runRoot": "C:\\Users\\HJK\\Desktop\\vibe coding作品\\拾光工作台\\测试资料\\自动添加验证-1793039976426",
+  "checks": [
+    {
+      "name": "首次启动可见自动添加和一键批量添加，详细添加保留",
+      "passed": true
+    },
+    {
+      "name": "自动添加中文目录，不填写表单即保存并浏览真实文件",
+      "passed": true
+    },
+    {
+      "name": "已有条目再次自动添加直接打开，保留分类进度标签与备注",
+      "passed": true
+    },
+    {
+      "name": "取消单个或批量选择不写入管理数据",
+      "passed": true
+    },
+    {
+      "name": "批量多选、自动沿用课程分类、重复跳过并显示失效路径和联接点原因",
+      "passed": true
+    },
+    {
+      "name": "全部重复时不重写配置、不重建索引，仍可打开已有条目",
+      "passed": true
+    },
+    {
+      "name": "自动加入的真实子目录可浏览，文件可搜索，管理数据重启后恢复",
+      "passed": true
+    },
+    {
+      "name": "项目内自动添加沿用项目分类，未选择的链接目标不被添加",
+      "passed": true
+    },
+    {
+      "name": "960×700窗口的三个添加入口均可见且没有横向溢出",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "completedAt": "2026-10-26T18:39:39.873Z",
+  "bundle": "C:\\Users\\HJK\\Desktop\\vibe coding作品\\拾光工作台\\release\\拾光工作台-v1.9.0-Windows-x64"
+}

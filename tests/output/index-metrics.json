@@ -1,0 +1,13 @@
+{
+  "files": 3001,
+  "durationMs": 1382,
+  "progressEvents": 8,
+  "lastStatus": {
+    "phase": "完成",
+    "files": 3001,
+    "folders": 2,
+    "skipped": 1,
+    "errors": 0,
+    "current": ""
+  }
+}

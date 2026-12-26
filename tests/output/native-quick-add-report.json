@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-10-26T11:55:34.585Z",
+  "nativeDialog": true,
+  "projects": [
+    {
+      "name": "中文课程甲",
+      "root": "C:\\Users\\HJK\\Desktop\\vibe coding作品\\拾光工作台\\测试资料\\快捷原生验证\\只选择这里的两个文件夹\\中文课程甲"
+    },
+    {
+      "name": "中文项目乙",
+      "root": "C:\\Users\\HJK\\Desktop\\vibe coding作品\\拾光工作台\\测试资料\\快捷原生验证\\只选择这里的两个文件夹\\中文项目乙"
+    }
+  ],
+  "count": 2
+}

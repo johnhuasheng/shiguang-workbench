@@ -1,0 +1,34 @@
+{
+  "startedAt": "2026-10-26T17:53:24.355Z",
+  "root": "C:\\Users\\HJK\\Desktop\\vibe coding作品\\拾光工作台\\测试资料\\自动更新验证-1793037204272",
+  "bundle": "C:\\Users\\HJK\\Desktop\\vibe coding作品\\拾光工作台\\release\\拾光工作台-v1.7.0-Windows-x64",
+  "checks": [
+    {
+      "name": "外部新建文件与多层目录自动进入搜索，当前文件列表同步更新且不丢草稿",
+      "passed": true,
+      "durationMs": 13878
+    },
+    {
+      "name": "外部改名与删除自动修正搜索结果，项目范围正确",
+      "passed": true,
+      "durationMs": 14901
+    },
+    {
+      "name": "资料减少后自动回到有效页码；失效根目录与外部联接点安全处理",
+      "passed": true,
+      "durationMs": 14957
+    },
+    {
+      "name": "原目录恢复后无需重新添加或重启即可自动恢复索引",
+      "passed": true,
+      "durationMs": 14731
+    },
+    {
+      "name": "设置显示真实自动检查状态与有限批量；页面保持可交互",
+      "passed": true,
+      "durationMs": 188
+    }
+  ],
+  "errors": [],
+  "completedAt": "2026-10-26T17:54:25.688Z"
+}

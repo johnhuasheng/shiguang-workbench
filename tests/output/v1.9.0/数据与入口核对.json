@@ -1,0 +1,16 @@
+{
+  "CheckedAt": "2026-10-27T06:34:57.7155735+08:00",
+  "Version": "1.9.0",
+  "FormalConfigPath": "C:\\Users\\HJK\\AppData\\Roaming\\ShiguangWorkbench\\workbench.json",
+  "ProjectCount": 45,
+  "FormalConfigSHA256": "F80FB2C9296E048017B325C53A3869F686212FE4583B942799A8269F2A0D2FDE",
+  "MatchesPreDeliveryBackup": true,
+  "UserDataModifiedByThisRun": false,
+  "OriginalFilesModifiedByThisRun": false,
+  "RootLauncher": "启动拾光工作台.cmd",
+  "RootLauncherUTF8NoBOM": true,
+  "RootLauncherCRLF": true,
+  "PreferredVersion": "1.9.0",
+  "FinalSealBackup": "backups/最终封版前-20261027-063406",
+  "ArchiveSHA256": "95ED0D305FEA2D725E34E66382F51B31C275648D46D986BCBEB2B33C3941CC7D"
+}

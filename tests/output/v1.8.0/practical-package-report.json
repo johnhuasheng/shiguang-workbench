@@ -1,0 +1,54 @@
+{
+  "startedAt": "2026-10-26T18:15:34.057Z",
+  "runRoot": "C:\\Users\\HJK\\Desktop\\vibe coding作品\\拾光工作台\\测试资料\\实用优化验证-1793038534025",
+  "checks": [
+    {
+      "name": "45个目录默认紧凑列表，不显示未填写的0%进度",
+      "passed": true
+    },
+    {
+      "name": "文件夹名称、路径、多关键词和标签查找准确",
+      "passed": true
+    },
+    {
+      "name": "多选批量归类保持原目录、进度和文件元数据",
+      "passed": true
+    },
+    {
+      "name": "批量置顶、侧栏快捷入口与列表/卡片切换可保存",
+      "passed": true
+    },
+    {
+      "name": "首页直接搜索实际文件，扫描期间结果不会被持续推迟",
+      "passed": true
+    },
+    {
+      "name": "文档、表格快捷筛选对应真实扩展名，相关目录也可查找",
+      "passed": true
+    },
+    {
+      "name": "目录整行可进入、默认关闭详情面板、文件键盘操作可用",
+      "passed": true
+    },
+    {
+      "name": "文件索引确实写入缓存，刷新队列最多两个目录同时扫描",
+      "passed": true
+    },
+    {
+      "name": "重启恢复分类置顶和备注，已有索引可恢复并后台更新",
+      "passed": true
+    },
+    {
+      "name": "无效批量参数被拒绝，配置不被部分修改",
+      "passed": true
+    },
+    {
+      "name": "960×700窗口的目录查找、批量操作和导航不溢出",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "bundle": "C:\\Users\\HJK\\Desktop\\vibe coding作品\\拾光工作台\\release\\拾光工作台-v1.8.0-Windows-x64",
+  "passed": true,
+  "completedAt": "2026-10-26T18:15:40.260Z"
+}

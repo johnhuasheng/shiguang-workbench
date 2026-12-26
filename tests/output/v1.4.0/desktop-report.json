@@ -1,0 +1,100 @@
+{
+  "startedAt": "2026-10-26T16:42:18.714Z",
+  "runRoot": "C:\\Users\\HJK\\Desktop\\vibe coding作品\\拾光工作台\\测试资料\\桌面验证-1793032938703",
+  "checks": [
+    {
+      "name": "首次启动为空白数据，真实统计为零",
+      "passed": true,
+      "durationMs": 656
+    },
+    {
+      "name": "中文目录添加、类型标签进度下一步与置顶",
+      "passed": true,
+      "durationMs": 378
+    },
+    {
+      "name": "真实文件、子目录导航、上级和长中文文件名",
+      "passed": true,
+      "durationMs": 668
+    },
+    {
+      "name": "收藏、应用内标签备注保存，原始资料不被修改",
+      "passed": true,
+      "durationMs": 130
+    },
+    {
+      "name": "全局/项目搜索、子目录文件、标签备注及组合筛选",
+      "passed": true,
+      "durationMs": 1456
+    },
+    {
+      "name": "Ctrl+K 搜索聚焦与 Esc 关闭弹窗",
+      "passed": true,
+      "durationMs": 57
+    },
+    {
+      "name": "调用 Windows 默认程序打开真实测试文件、资源管理器定位与复制",
+      "passed": true,
+      "durationMs": 399
+    },
+    {
+      "name": "重复添加被拒绝且不增加管理记录",
+      "passed": true,
+      "durationMs": 168
+    },
+    {
+      "name": "第二个项目隔离搜索范围，首页进度与最近访问来自实际记录",
+      "passed": true,
+      "durationMs": 598
+    },
+    {
+      "name": "导出配置、导入覆盖、导入前自动备份",
+      "passed": true,
+      "durationMs": 47
+    },
+    {
+      "name": "关闭再启动，分类标签备注收藏进度与最近记录恢复",
+      "passed": true,
+      "durationMs": 842
+    },
+    {
+      "name": "原文件移动后收藏显示失效，页面正常且可保留备注",
+      "passed": true,
+      "durationMs": 600
+    },
+    {
+      "name": "整个目录失效与重新关联保留相对路径备注",
+      "passed": true,
+      "durationMs": 237
+    },
+    {
+      "name": "真实 Windows 目录拒绝访问被安全处理（仅测试目录 ACL）",
+      "passed": true,
+      "durationMs": 87
+    },
+    {
+      "name": "移除条目仅删除管理记录，真实项目文件仍然存在",
+      "passed": true,
+      "durationMs": 198
+    },
+    {
+      "name": "3001文件的桌面索引、分页和扫描期间界面可响应",
+      "passed": true,
+      "durationMs": 2528
+    },
+    {
+      "name": "桌面接口拒绝越界路径且页面没有 Node.js 权限",
+      "passed": true,
+      "durationMs": 20
+    },
+    {
+      "name": "960×700 窗口和设置页无页面横向溢出",
+      "passed": true,
+      "durationMs": 171
+    }
+  ],
+  "errors": [],
+  "responsiveDuringIndexMs": 31,
+  "completedAt": "2026-10-26T16:42:28.549Z",
+  "passed": true
+}

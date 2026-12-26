@@ -1,0 +1,62 @@
+{
+  "Version": "1.8.0",
+  "CheckedAt": "2026-10-27T02:20:31.1098048+08:00",
+  "Archive": "拾光工作台-v1.8.0-Windows-x64.zip",
+  "ArchiveBytes": 142488605,
+  "ArchiveSHA256": "9E33FF17D191BE93552F350BB84A5C0C373B8371609AFA486CA57FFA42312C2A",
+  "ZipEntryCount": 96,
+  "ContentChecks": [
+    {
+      "File": "拾光工作台.exe",
+      "SHA256": "5C4718CD0863732B5C16D6B4001CEDA79F6DA2F2C068E135326D115712D459B4",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/dist-electron/main.cjs",
+      "SHA256": "C60D8D174CA94E5636DAE44FA58F8603462992B7D3F62652CAE79453DD482160",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/dist-electron/indexer.cjs",
+      "SHA256": "61FD479A53E3B912FE75878FF61B587941D50716119EA316EC46ACB05D74DCF0",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/dist-electron/preload.cjs",
+      "SHA256": "CCEB4AC8FD98C9622D7932FBF71128C8199355A8E2D429EC668A86F4EA9CA7FE",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/package.json",
+      "SHA256": "C2FFB3F3DA16F0BC0FEE26AC19A2B03073C18DE5DB9235CB4A20F3DEB80C4B41",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/dist/assets/index-D4ZBROI0.js",
+      "SHA256": "41D22492248756DB7557100202D40F3127BC8854E467523F70B48D84995A54F7",
+      "Matches": true
+    },
+    {
+      "File": "使用说明.md",
+      "SHA256": "36E10F9CA1CFCD97B854F885154DD595A9B271CAA7310C6A4577ECB1D8FC0A34",
+      "Matches": true
+    },
+    {
+      "File": "批量撤销验证说明.md",
+      "SHA256": "C76AF1ED92D37EC081DEDA6F34996A9CCC409EA4E550CD4BBFD28B85BCD0F6E7",
+      "Matches": true
+    }
+  ],
+  "ExistingUnitPassed": 20,
+  "NewBatchUnitPassed": 3,
+  "SourceBatchUndoPassed": 9,
+  "SourceFilterBatchPassed": 9,
+  "PortableBatchUndoPassed": 9,
+  "PortablePracticalPassed": 11,
+  "PortableDraftPassed": 9,
+  "PageErrors": 0,
+  "FormalConfigSHA256": "F80FB2C9296E048017B325C53A3869F686212FE4583B942799A8269F2A0D2FDE",
+  "FormalConfigMatchesBackup": true,
+  "SourceMainMatchesPackage": true,
+  "SourceFrontendMatchesPackage": true
+}

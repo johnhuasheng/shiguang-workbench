@@ -1,0 +1,43 @@
+{
+  "Version": "1.4.0",
+  "CheckedAt": "2026-10-27T00:50:44.2448941+08:00",
+  "Archive": "拾光工作台-v1.4.0-Windows-x64.zip",
+  "ArchiveBytes": 142469503,
+  "ArchiveSHA256": "9CD19B585812C3956587D27F44911533E0BE43F57F9411027E152CE4347212CF",
+  "ZipEntryCount": 92,
+  "ContentChecks": [
+    {
+      "File": "拾光工作台.exe",
+      "SHA256": "5C4718CD0863732B5C16D6B4001CEDA79F6DA2F2C068E135326D115712D459B4",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/dist-electron/main.cjs",
+      "SHA256": "E745550970E4BA3F836FFCA573A850B4345DBF90F3532E184E6A09DA78E769AC",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/dist-electron/preload.cjs",
+      "SHA256": "5536314A2BFE75FAF45A0CD8AC3D13566A426B5AD69D99DCAA6B03397C3A3E28",
+      "Matches": true
+    },
+    {
+      "File": "resources/app/package.json",
+      "SHA256": "44E2FF68383BCE5DE5AA7C9C5651C69A41D4BAF3D9D195FA21C8BE2872F7DAF9",
+      "Matches": true
+    },
+    {
+      "File": "使用说明.md",
+      "SHA256": "86B6CAA01BF356166F58C2E4B264A4BBA2447F9E7B77D840F7196FDA517C240A",
+      "Matches": true
+    }
+  ],
+  "UnitTestsPassed": 15,
+  "DesktopRegressionPassed": 18,
+  "PortableDraftTestsPassed": 9,
+  "PortableFilterBatchTestsPassed": 9,
+  "PageErrors": 0,
+  "FormalConfigSHA256": "F80FB2C9296E048017B325C53A3869F686212FE4583B942799A8269F2A0D2FDE",
+  "FormalConfigMatchesBackup": true,
+  "SourceMainMatchesPackage": true
+}
