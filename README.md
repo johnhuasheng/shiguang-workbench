@@ -1,5 +1,25 @@
 # 拾光工作台
 
+关联已有文件夹，在本地检索资料、记录项目进度，用系统默认程序打开文件。基于 Electron、React 和 TypeScript。
+
+[手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/shiguang-workbench/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [使用说明](https://github.com/johnhuasheng/shiguang-workbench/blob/main/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
+- [实现源码](https://github.com/johnhuasheng/shiguang-workbench/tree/main/src)
+- [桌面端](https://github.com/johnhuasheng/shiguang-workbench/tree/main/electron)
+
+手机可阅读说明并查看项目资料。完整功能需要在电脑上安装依赖或连接相应设备。
+
+[MIT 许可](./LICENSE) · MIT 仅适用于 johnhuasheng 有权许可的原创程序代码。第三方代码、教程与示例、课程文档、数据、模型、硬件设计、字体和影音图片均保留各自权利及原许可。
+
+---
+
+## 原项目文档
+
+# 拾光工作台
+
 Windows 本地个人文件工作台，Electron + React + TypeScript。关联已有文件夹，以只读方式浏览、后台搜索实际文件，记录项目进度，并通过 Windows 默认程序打开资料。
 
 直接双击 **启动拾光工作台.cmd**。先看 [交付说明](交付说明.md) 和 [使用说明](使用说明.md)；当前验证范围见 [实际验证报告](docs/实际验证报告.md)，数据恢复见 [恢复与回退](docs/恢复与回退.md)。各版本历史验证继续保留在 docs 中。
